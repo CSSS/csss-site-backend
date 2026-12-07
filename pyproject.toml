@@ -5,16 +5,16 @@ requires-python = "~=3.13.0"
 
 dependencies = [
     # major
-    "fastapi==0.165.0",
+    "fastapi==0.165.1",
     "gunicorn==27.0.1",
-    "uvicorn[standard]==0.54.0",
+    "uvicorn[standard]==0.55.0",
     "sqlalchemy[asyncio]==2.1.9",
     "asyncpg==0.32.0",
     "alembic==1.20.1",
     # minor
-    "xmltodict==1.0.4",
+    "xmltodict==1.0.5",
     "httpx==0.29.0",
-    "pydantic-settings==2.16.3",
+    "pydantic-settings==2.16.4",
     "gtfs-realtime-bindings==3.0.0",
     "python-multipart>=0.0.34",
     "pillow>=13.0.0",

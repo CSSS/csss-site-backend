@@ -5,24 +5,24 @@ requires-python = "~=3.13.0"
 
 dependencies = [
     # major
-    "fastapi==0.165.0",
+    "fastapi==0.168.3",
     "gunicorn==27.0.1",
-    "uvicorn[standard]==0.54.0",
-    "sqlalchemy[asyncio]==2.1.9",
+    "uvicorn[standard]==0.58.0",
+    "sqlalchemy[asyncio]==2.1.10",
     "asyncpg==0.32.0",
     "alembic==1.20.1",
     # minor
-    "xmltodict==1.0.4",
+    "xmltodict==1.1.1",
     "httpx==0.29.0",
-    "pydantic-settings==2.16.3",
+    "pydantic-settings==2.16.4",
     "gtfs-realtime-bindings==3.0.0",
-    "python-multipart>=0.0.34",
+    "python-multipart>=0.0.37",
     "pillow>=13.0.0",
 ]
 
 [project.optional-dependencies]
 dev = [
-    "ruff==0.17.6", # linting and formatter
+    "ruff==0.17.8", # linting and formatter
     "pre-commit",
 ]
 
